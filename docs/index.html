@@ -1,0 +1,115 @@
+<!doctype html><html><head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Central Scalping Bot — $60</title>
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+background:#0a0e14;color:#e6e6e6;line-height:1.6}
+.wrap{max-width:900px;margin:0 auto;padding:40px 20px}
+header{text-align:center;margin-bottom:40px}
+h1{font-size:42px;font-weight:800;background:linear-gradient(135deg,#f59e0b,#fbbf24);
+-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+margin-bottom:12px}.tagline{font-size:18px;color:#888}
+.price-badge{display:inline-block;margin-top:20px;background:#f59e0b;color:#000;
+padding:10px 24px;border-radius:30px;font-weight:800;font-size:22px}
+h2{font-size:26px;margin:40px 0 16px;color:#f59e0b}
+.card{background:#151a22;border-radius:16px;padding:24px;margin-bottom:16px;
+border:1px solid #1f2937}.grid{display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.feature-icon{font-size:32px;margin-bottom:8px}
+.feature-title{font-weight:700;font-size:16px;margin-bottom:6px;color:#f59e0b}
+.feature-desc{font-size:14px;color:#888}ol.steps{padding-left:24px;
+font-size:15px;color:#ccc}ol.steps li{margin-bottom:12px}
+label{display:block;font-size:13px;color:#888;margin-bottom:6px}
+input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #1f2937;
+background:#0a0e14;color:#e6e6e6;font-size:16px}input:focus{outline:none;
+border-color:#f59e0b}button{width:100%;padding:16px;border-radius:10px;border:0;
+background:#25D366;color:#fff;font-weight:700;font-size:16px;cursor:pointer}
+button:disabled{opacity:.4;cursor:not-allowed}
+.highlight{background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#000;
+padding:12px 16px;border-radius:10px;font-weight:700;text-align:center;margin:16px 0}
+.ok{color:#4ade80}.err{color:#f87171}.status{margin-top:12px;font-size:14px;min-height:20px}
+.muted{color:#555;font-size:12px;text-align:center;margin-top:40px}
+.muted a{color:#555}.ticker{display:flex;align-items:center;justify-content:center;
+gap:10px;background:#151a22;border-radius:12px;padding:14px 20px;margin-bottom:30px;
+border:1px solid #1f2937}.ticker-price{font-size:24px;font-weight:800;color:#f59e0b;
+font-variant-numeric:tabular-nums}.ticker-change{font-size:14px;font-weight:600;
+padding:3px 10px;border-radius:20px}.up{color:#4ade80;background:rgba(74,222,128,.1)}
+.down{color:#f87171;background:rgba(248,113,113,.1)}
+.ticker-live{width:8px;height:8px;border-radius:50%;background:#4ade80;
+animation:pulse 1.5s infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+@media(max-width:640px){h1{font-size:30px}.wrap{padding:24px 16px}}</style></head><body>
+<div class="wrap"><header><h1>The Central Scalping Bot</h1>
+<p class="tagline">AI-powered scalping with 5 voting agents</p>
+<div class="price-badge">$60 · one-time license</div></header>
+<div class="ticker"><div class="ticker-live"></div>
+<span style="color:#888;font-size:13px;font-weight:600">BTC/USDT</span>
+<span class="ticker-price" id="btcPrice">—</span>
+<span class="ticker-change" id="btcChange">—</span></div>
+<h2>What's inside</h2><div class="grid">
+<div class="card"><div class="feature-icon">📈</div>
+<div class="feature-title">TrendAgent</div>
+<div class="feature-desc">Multi-timeframe EMA + ADX confirmation before every entry.</div></div>
+<div class="card"><div class="feature-icon">🛡</div>
+<div class="feature-title">RiskAgent</div>
+<div class="feature-desc">Caps position size, blocks &gt;3 open trades, enforces daily loss limit.</div></div>
+<div class="card"><div class="feature-icon">🧠</div>
+<div class="feature-title">SentimentAgent</div>
+<div class="feature-desc">Reads funding rate, RSI extremes, and optional Gemini news signal.</div></div>
+<div class="card"><div class="feature-icon">⚡</div>
+<div class="feature-title">ExecutionAgent</div>
+<div class="feature-desc">Monitors slippage, latency, and fill quality — rejects bad fills.</div></div>
+<div class="card"><div class="feature-icon">👁</div>
+<div class="feature-title">GuardianAgent</div>
+<div class="feature-desc">Continuous equity / spread / API-error monitoring with emergency stop.</div></div>
+<div class="card"><div class="feature-icon">🎯</div>
+<div class="feature-title">Daily target</div>
+<div class="feature-desc">Stops for the day when you hit your profit or loss target.</div></div>
+<div class="card"><div class="feature-icon">💬</div>
+<div class="feature-title">WhatsApp alerts</div>
+<div class="feature-desc">Every trade, connection, and target hit sent to your WhatsApp.</div></div>
+<div class="card"><div class="feature-icon">🔊</div>
+<div class="feature-title">Voice notifications</div>
+<div class="feature-desc">Spoken alerts when the bot connects, disconnects, or hits target.</div></div>
+</div>
+<h2>How it works</h2><div class="card"><ol class="steps">
+<li><strong>Enter your WhatsApp number</strong> below — the bot sends trade alerts there.</li>
+<li><strong>Pay 222000 UGX</strong> (≈$60) to MTN MoMo <strong style="color:#f59e0b">0789873308</strong>.</li>
+<li><strong>Send your payment screenshot</strong> on WhatsApp — you'll get your license key within 10 minutes.</li>
+<li><strong>Paste the key into your bot</strong> (in <code>.env</code> as <code>LICENSE_KEY=TCSB-...</code>) and restart.</li>
+<li>The bot runs 24/7, votes with 5 agents on every signal, and messages you on WhatsApp.</li>
+</ol></div>
+<h2>Get your license</h2><div class="card">
+<label for="phone">Your WhatsApp number</label>
+<input id="phone" type="tel" placeholder="0789873308" inputmode="numeric" autocomplete="tel">
+<div class="highlight" style="margin-top:14px">Send 222000 UGX to 0789873308</div>
+<button id="payBtn" onclick="startPayment()">💬 Continue on WhatsApp</button>
+<div id="status" class="status"></div></div>
+<p class="muted">⚠️ Trading involves risk. This tool does not guarantee profits.
+Run on demo/testnet before risking real money.<br><br>
+</p></div>
+<script>
+const WA_NUMBER="256789873308";
+function normalizePhone(raw){const d=raw.replace(/\D/g,"");
+if(d.startsWith("0"))return "256"+d.slice(1);
+if(d.startsWith("256"))return d;if(d.length===9)return "256"+d;return null;}
+async function startPayment(){const btn=document.getElementById("payBtn");
+const st=document.getElementById("status");
+const phone=document.getElementById("phone").value.trim();
+const intl=normalizePhone(phone);
+if(!intl){st.textContent="❌ Enter a valid Ugandan number";st.className="status err";return;}
+btn.disabled=true;st.textContent="Saving your number…";st.className="status";
+st.innerHTML=`✅ Opening WhatsApp for <strong>${intl}</strong>…`;
+st.className="status ok";
+const text=encodeURIComponent(`Hi, I want to buy The Central Scalping Bot. My WhatsApp number is ${intl}. Sending the MTN MoMo payment screenshot now.`);
+window.open(`https://wa.me/${WA_NUMBER}?text=${text}`,"_blank");
+btn.disabled=false;}
+async function updateTicker(){try{
+const r=await fetch("https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT").then(x=>x.json());
+const p=parseFloat(r.lastPrice),c=parseFloat(r.priceChangePercent);
+document.getElementById("btcPrice").textContent="$"+p.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+const el=document.getElementById("btcChange");
+el.textContent=(c>=0?"▲ ":"▼ ")+Math.abs(c).toFixed(2)+"%";
+el.className="ticker-change "+(c>=0?"up":"down");
+}catch(e){document.getElementById("btcPrice").textContent="—";}}
+updateTicker();setInterval(updateTicker,5000);
+</script></body></html>
