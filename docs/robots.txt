@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://danielarinaitwe294-ui.github.io/Central-bot/sitemap.xml
